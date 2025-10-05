@@ -1,0 +1,73 @@
+@font-face {
+  font-family: apple;
+  src: url(/sf-pro-text_semibold.woff2);
+}
+
+html,body{
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  box-sizing: border-box;
+  font-family: apple;
+}
+
+
+#nav{
+  background-color: rgb(52, 50, 50);
+  height: 50px;
+  width: 100%;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+#img{
+background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_medium_2x.jpg);
+  height: 80%;
+  width: 100%;
+  color: white;
+  text-align: center;
+ padding-top: 30px;
+  background-size: cover;
+  background-position: center;
+  font-size: x-large;
+}
+
+#img h1,p{
+  margin: 0;
+}
+
+ button{
+  padding: 10px 20px;
+  margin-top: 20px;
+  background-color: rgb(73, 110, 211);
+  color: white;
+  border: none;
+  border-radius: 15px;
+  font-size: 20px;
+}
+
+.buy{
+  background-color: transparent;
+  border: 1px solid rgb(73, 110, 211) ;
+    border-radius: 15px;
+}
+
+section{
+  height: 100%;
+  width: 100%;
+  text-align: center;
+  background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-air/hero_iphone_air__0gxyavihpiqu_medium_2x.jpg);
+  background-size: cover;
+  background-position: center;
+  font-size: xx-large;
+}
+
+.buy2{
+   background-color: transparent;
+  border: 2px solid rgb(73, 110, 211) ;
+    border-radius: 15px;
+    color: rgb(73, 110, 211);
+}
